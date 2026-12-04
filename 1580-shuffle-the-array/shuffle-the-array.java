@@ -3,7 +3,7 @@ class Solution {
         int[] ans=new int[nums.length];
 
         int i=0, j=n;
-        int index=0; // it will tell me index of new arr
+        int index=0; 
 
         while(index<nums.length){
             if(index % 2 == 0){
